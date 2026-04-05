@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(sed 's/.*\\\\.//')",
+      "Bash(file \"c:/Users/PC/Desktop/Projects/GAN/0_SWELL/\"*.pdf)",
+      "Bash(head -3 \"c:/Users/PC/Desktop/Projects/GAN/0_SWELL/3 - Feature dataset/per sensor/\"*.csv)",
+      "Bash(wc -l \"c:/Users/PC/Desktop/Projects/GAN/0_SWELL/3 - Feature dataset/per sensor/\"*.csv)",
+      "Bash(python -c \"import torch; import pandas; import sklearn; print\\('torch:', torch.__version__\\); print\\('pandas:', pandas.__version__\\); print\\('sklearn OK'\\)\")",
+      "Bash(python -c \"import sys; print\\(sys.version\\)\")",
+      "Bash(pip list:*)",
+      "Bash(pip install:*)",
+      "Bash(python -c \"import sys; [print\\(repr\\(line[:300]\\)\\) for line in sys.stdin]\")",
+      "Bash(python -c ':*)"
+    ]
+  }
+}

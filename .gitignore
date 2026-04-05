@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# GAN outputs
+output/
+
+# Data (large files)
+0_SWELL/
+
+# IDE
+.vscode/
